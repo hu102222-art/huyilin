@@ -1,0 +1,128 @@
+{
+  "experts": [
+    {
+      "name": "Martijn C. Nawijn",
+      "aliases": [
+        "Nawijn MC",
+        "Nawijn M"
+      ],
+      "orcid": "0000-0003-3372-6521",
+      "affiliations": [
+        "Groningen",
+        "UMCG"
+      ],
+      "focus": "气道上皮单细胞和空间图谱"
+    },
+    {
+      "name": "Teal S. Hallstrand",
+      "aliases": [
+        "Hallstrand TS"
+      ],
+      "orcid": "0000-0002-5059-6872",
+      "affiliations": [
+        "University of Washington",
+        "Seattle"
+      ],
+      "focus": "变应原挑战与上皮—先天免疫"
+    },
+    {
+      "name": "John V. Fahy",
+      "aliases": [
+        "Fahy JV",
+        "Fahy J"
+      ],
+      "orcid": "0000-0001-5427-9308",
+      "affiliations": [
+        "University of California, San Francisco",
+        "UCSF"
+      ],
+      "focus": "人哮喘样本、2 型炎症分型"
+    },
+    {
+      "name": "Bart N. Lambrecht",
+      "aliases": [
+        "Lambrecht BN",
+        "Lambrecht B"
+      ],
+      "orcid": "0000-0003-4376-6834",
+      "affiliations": [
+        "Ghent",
+        "VIB",
+        "Erasmus"
+      ],
+      "focus": "树突细胞、巨噬细胞与黏膜免疫"
+    },
+    {
+      "name": "Hirohito Kita",
+      "aliases": [
+        "Kita H"
+      ],
+      "affiliations": [
+        "Mayo Clinic"
+      ],
+      "focus": "上皮警报素、ILC2 与嗜酸粒细胞"
+    }
+  ],
+  "anchor": "(asthma OR asthmatic OR \"allergic airway inflammation\")",
+  "bridge": "(asthma OR airway) AND (senescence OR SASP OR benzoapyrene OR \"benzo(a)pyrene\" OR \"aryl hydrocarbon receptor\" OR \"polycyclic aromatic hydrocarbons\")",
+  "facets": [
+    {
+      "label": "上皮衰老 / SASP",
+      "weight": 5,
+      "terms": [
+        "senescen",
+        "SASP",
+        "CDKN2A",
+        "CDKN1A"
+      ]
+    },
+    {
+      "label": "污染物 / AhR",
+      "weight": 5,
+      "terms": [
+        "aryl hydrocarbon receptor",
+        "AhR",
+        "benzo(a)pyrene",
+        "benzo[a]pyrene",
+        "polycyclic aromatic",
+        "air pollution",
+        "PM2.5"
+      ]
+    },
+    {
+      "label": "上皮 / 重塑 / 串扰",
+      "weight": 3,
+      "terms": [
+        "epitheli",
+        "fibroblast",
+        "remodel",
+        "crosstalk"
+      ]
+    },
+    {
+      "label": "单细胞 / 空间 / 公共数据",
+      "weight": 4,
+      "terms": [
+        "single-cell",
+        "single cell",
+        "scRNA",
+        "spatial transcript",
+        "bulk RNA",
+        "public dataset"
+      ]
+    },
+    {
+      "label": "2 型免疫与环境变应原",
+      "weight": 2,
+      "terms": [
+        "IL-33",
+        "TSLP",
+        "ILC2",
+        "type 2 inflamm",
+        "house dust mite",
+        "dendritic",
+        "macrophage"
+      ]
+    }
+  ]
+}
